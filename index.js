@@ -16,7 +16,7 @@ app.use(express.json());
 IniciarWsp(() => {
     // Rutas
     app.use("/", router);
-
+    console.log("antes de app.listen")
     app.listen(PORT, () => {
         console.log(`---`);
         console.log(`🚀 Servidor Express ejecutándose en el puerto ${PORT}`);
